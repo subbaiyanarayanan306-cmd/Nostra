@@ -687,39 +687,6 @@ body {
 .product h3{
     margin-top:10px;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* MEDIA QUERY RESPONSIVE : */
 
 @media screen and (max-width: 700px) {
@@ -731,4 +698,32 @@ body {
     display: block;
     cursor: pointer;
   }
+  /* SLIDER : */
+  .slider{
+    height:250px;
+  }
+
+  .slider-image__content h1{
+     font-size: 30px;
+  }
+
+  .slider-image__content h3{
+      font-size: 25px;
+      margin-top: 8;
+  }
+
+  .slider-image__content button{
+      
+    padding: 8px 16px;
+    font-size: 20px;
+    margin-top: 12px;
+  }
+
+  .slider-left__button,
+  .slider-right__button{
+    font-size: 32px;
+  }
+
+
+
 }
