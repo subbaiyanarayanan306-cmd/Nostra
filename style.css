@@ -729,4 +729,270 @@ body {
 }
 
 
+/* NEWW : */
+
+@media screen and (max-width: 1024px){
+
+  /* BRAND */
+  .brand-container__section{
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  /* CUSTOMER */
+  .customer-container--1{
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .customer-container--2{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .customer-one{
+    width: 45%;
+  }
+
+  /* ARRIVAL */
+  .arrival-flex{
+    justify-content: center;
+  }
+
+  /* OFFER */
+  .offer-container{
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .offer-image img{
+    width: 100%;
+    height: auto;
+  }
+
+  .offer-content h1{
+    font-size: 45px;
+  }
+
+  .offer-content h2{
+    font-size: 30px;
+  }
+
+  .offer-content button{
+    font-size: 20px;
+    padding: 14px 24px;
+  }
+
+  /* PRODUCTS */
+  .products{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  /* CONTACT */
+  .contact-form{
+    width: 90%;
+  }
+
+}
+
+
+
+
+
+@media screen and (max-width: 700px) {
+
+  /* NAVBAR */
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-menu-toggle {
+    display: block;
+    cursor: pointer;
+  }
+
+  .navbar h1{
+    font-size: 24px;
+  }
+
+  /* TOP BAR */
+  .first-container__topname h2{
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* SLIDER */
+  .slider{
+    height: 250px;
+  }
+
+  .slider-image__content h1{
+    font-size: 24px;
+  }
+
+  .slider-image__content h3{
+    font-size: 14px;
+    margin-top: 8px;
+  }
+
+  .slider-image__content button{
+    padding: 8px 14px;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .slider-left__button,
+  .slider-right__button{
+    font-size: 28px;
+  }
+
+  /* BRAND */
+  .brand-container__section{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .brand-container__section img{
+    width: 55px;
+  }
+
+  /* CUSTOMER */
+  .customer-container--1{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .customer-text--1 h2{
+    font-size: 24px;
+  }
+
+  .customer-text--2 p{
+    font-size: 18px;
+  }
+
+  .customer-container--2{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .customer-one{
+    width: 100%;
+  }
+
+  /* ARRIVAL */
+  .arrival-flex{
+    justify-content: center;
+  }
+
+  .arrival-one{
+    width: 100%;
+  }
+
+  /* MOST WANTED */
+  .most-wanted-one{
+    width: 220px;
+  }
+
+  .sale-overlay{
+    font-size: 18px;
+    padding: 5px 15px;
+  }
+
+  .most-wanted-one .heart-icon{
+    font-size: 30px;
+  }
+
+  /* OFFER */
+  .offer-container{
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .offer-image img{
+    width: 100%;
+    height: auto;
+  }
+
+  .offer-content h1{
+    font-size: 30px;
+  }
+
+  .offer-content h2{
+    font-size: 18px;
+  }
+
+  .offer-content button{
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+  /* JOIN */
+  .join-container input{
+    width: 90%;
+    font-size: 16px;
+  }
+
+  .join-container-input button{
+    font-size: 18px;
+  }
+
+  /* FOOTER */
+  .footer-container p{
+    font-size: 18px;
+  }
+
+  .footer-icons i{
+    font-size: 28px;
+  }
+
+  /* CONTACT */
+  .contact-form{
+    width: 95%;
+    padding: 25px;
+  }
+
+  .contact-form label{
+    font-size: 18px;
+  }
+
+  .contact-form input,
+  .contact-form textarea{
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .contact-form button{
+    font-size: 18px;
+  }
+
+  /* PRODUCT PAGE */
+  .product-page{
+    flex-direction: column;
+  }
+
+  .filter-section{
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid black;
+    padding-bottom: 20px;
+  }
+
+  .products{
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+
+
+
+
 
